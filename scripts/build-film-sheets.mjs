@@ -244,7 +244,7 @@ function page(f) {
   const url = `${SITE}/aifilmstudio/${f.slug}/`;
   const video = FILMS_BASE + f.file;
   const year = f.released.slice(0, 4);
-  const desc = `${f.title} (${year}, ${mmss(f.seconds)}) — a poem-film by Kira Velerevich from the ATUONA AI Film Studio. ${f.logline}`;
+  const desc = `${f.title} (${year}, ${mmss(f.seconds)}) — a poem-film by Kira Velerevich from the ATUONA Arthouse Studio. ${f.logline}`;
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'Movie',
@@ -259,7 +259,7 @@ function page(f) {
     image: (f.stills.length ? f.stills.map((_, i) => i + 1) : [1]).map((i) => `${url}still-${i}.jpg`),
     director: { '@type': 'Person', name: 'Kira Velerevich', alternateName: 'Elena Revicheva', url: `${SITE}/` },
     author: { '@type': 'Person', name: 'Kira Velerevich', alternateName: 'Elena Revicheva' },
-    productionCompany: { '@type': 'Organization', name: 'ATUONA AI Film Studio', url: `${SITE}/aifilmstudio/` },
+    productionCompany: { '@type': 'Organization', name: 'ATUONA Arthouse Studio', url: `${SITE}/aifilmstudio/` },
     trailer: { '@type': 'VideoObject', name: f.title, contentUrl: video, thumbnailUrl: `${url}still-1.jpg`, uploadDate: f.released, duration: iso(f.seconds) },
   };
   const poems = f.poems
@@ -274,7 +274,7 @@ function page(f) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(f.title)} · ATUONA AI Film Studio</title>
+<title>${esc(f.title)} · ATUONA Arthouse Studio</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
@@ -327,7 +327,7 @@ function page(f) {
 <header>
   <a class="back" href="/aifilmstudio/">&larr; FILMS</a>
   <a class="brand" href="/">ATUONA</a>
-  <div class="tag">AI Film Studio &middot; Film sheet</div>
+  <div class="tag">Arthouse Studio &middot; Film sheet</div>
 </header>
 <main class="wrap">
   <h1>${esc(f.title)}</h1>
@@ -343,7 +343,7 @@ function page(f) {
   ${f.stills.length ? `<div class="stills">${stills}</div>` : ''}
   <div class="links"><a href="${esc(video)}">Watch the film</a><a href="/">The vault: 99 fragments</a><a href="https://aideazz.xyz/portfolio">Artist portfolio</a></div>
 </main>
-<footer>ATUONA AI Film Studio &middot; <a href="https://atuona.xyz">atuona.xyz</a> &middot; A project of <strong>AIdeazz</strong> AI Lab &middot; <a href="https://aideazz.xyz/portfolio">aideazz.xyz/portfolio</a><br>Screenings, festivals, press: Kira Velerevich (Elena Revicheva) &middot; &copy; ${year}</footer>
+<footer>ATUONA Arthouse Studio &middot; <a href="https://atuona.xyz">atuona.xyz</a> &middot; A project of <strong>AIdeazz</strong> AI Lab &middot; <a href="https://aideazz.xyz/portfolio">aideazz.xyz/portfolio</a><br>Screenings, festivals, press: Kira Velerevich (Elena Revicheva) &middot; &copy; ${year}</footer>
 </body>
 </html>
 `;
