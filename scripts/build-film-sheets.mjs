@@ -21,6 +21,34 @@ const FILMS_BASE = 'https://webhook.aideazz.xyz/cto/films/';
 
 const FILMS = [
   {
+    slug: 'mortal-kombat',
+    poemsHeading: 'Fragment in the film',
+    title: 'Mortal Kombat',
+    file: 'mortal-kombat-2026-12-11T21-40-19.mp4',
+    seconds: 432,
+    released: '2026-12-11',
+    number: 10,
+    logline: 'A birthday in a Panama downpour: a woman at war with herself, with memory and with one man, until she simply rises.',
+    synopsis: [
+      'Kira walks under the rain in Panama and wants to be a child in her mother’s arms again. The fragment moves from “you” to “I” to “we”: the flight, the closed door, the club, the hotel room, the oncoming lane, and a crash that breaks the screen itself.',
+      'It ends on Gauguin’s Nevermore: the painting’s story, then the whole fragment in Russian, typed across the canvas line by line.',
+    ],
+    poems: [
+      ['#101', 'МОРТАЛ КОМБАТ', 'ATUONA'],
+    ],
+    credits: [
+      ['Fragment, direction, edit', 'Kira Velerevich (Elena Revicheva)'],
+      ['Characters', 'Kira; her mother; Ule, a Norwegian collector; Mila and Jean-Marc'],
+      ['Image', 'Keyframes from the cast’s reference portraits: Seedream v5 Pro (Venice)'],
+      ['Motion', 'Kling O3 Pro (Venice) · a few shots by Wan 3.0 (Venice)'],
+      ['Voice', 'OpenAI tts-1 (onyx), the studio’s narrator'],
+      ['Music', 'An original track built for the film from CC0 recordings of human musicians (cellos, voices, duduk, hand drums, metal) with a synthesized kick and bass'],
+      ['Text and glitch', 'Every stanza in English, typed into a PowerShell session with the voice (Get-Content .\\fragments\\101.txt); at the end Gauguin’s Nevermore story and the whole Russian fragment, typed over the painting'],
+    ],
+    specs: 'English voice · English and Russian text · 16:9 · stereo · 1080p master',
+    stills: [],
+  },
+  {
     "slug": "arearea",
     "poemsHeading": "Fragments in the film",
     "title": "Arearea",
