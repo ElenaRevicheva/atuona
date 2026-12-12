@@ -22,10 +22,11 @@ const FILMS_BASE = 'https://webhook.aideazz.xyz/cto/films/';
 const FILMS = [
   {
     slug: 'mortal-kombat',
+    english: ' The English was revised with AI help and approved by the poet. The fragment opens in the vault.',
     poemsHeading: 'Fragment in the film',
     title: 'Mortal Kombat',
-    file: 'mortal-kombat-2026-12-11T21-40-19.mp4',
-    seconds: 432,
+    file: 'mortal-kombat-2026-12-12T12-45-00.mp4',
+    seconds: 447,
     released: '2026-12-11',
     number: 10,
     logline: 'A birthday in a Panama downpour: a woman at war with herself, with memory and with one man, until she simply rises.',
@@ -39,8 +40,8 @@ const FILMS = [
     credits: [
       ['Fragment, direction, edit', 'Kira Velerevich (Elena Revicheva)'],
       ['Characters', 'Kira; her mother; Ule, a Norwegian collector; Mila and Jean-Marc'],
-      ['Image', 'Keyframes from the cast’s reference portraits: Seedream v5 Pro (Venice)'],
-      ['Motion', 'Kling O3 Pro (Venice) · a few shots by Wan 3.0 (Venice)'],
+      ['Image', 'Keyframes from the cast’s reference portraits: Seedream v5 Pro, some edits by Nano Banana (Venice)'],
+      ['Motion', 'Kling O3 Pro · a few shots by Seedance 2.5 and Wan 3.0 (Venice)'],
       ['Voice', 'OpenAI tts-1 (onyx), the studio’s narrator'],
       ['Music', 'An original track built for the film from CC0 recordings of human musicians (cellos, voices, duduk, hand drums, metal) with a synthesized kick and bass'],
       ['Text and glitch', 'Every stanza in English, typed into a PowerShell session with the voice (Get-Content .\\fragments\\101.txt); at the end Gauguin’s Nevermore story and the whole Russian fragment, typed over the painting'],
@@ -364,7 +365,7 @@ function page(f) {
   <video controls preload="metadata" playsinline poster="still-1.jpg" src="${esc(video)}"></video>
   <div class="grid">
     <section class="syn"><h2>Synopsis</h2>${f.synopsis.map((p) => `<p>${esc(p)}</p>`).join('')}
-      <p style="font-size:14px;color:var(--muted)">Adult in mood, never explicit. On screen and in the voice: English.${f.poems.some((p) => p[2] === 'LITPROM') ? ' The LITPROM poems exist only in Russian and were translated line for line for the film.' : ' Every stanza is the poet\u2019s own English, unchanged. Each fragment opens in the vault.'}</p>
+      <p style="font-size:14px;color:var(--muted)">Adult in mood, never explicit. On screen and in the voice: English.${f.poems.some((p) => p[2] === 'LITPROM') ? ' The LITPROM poems exist only in Russian and were translated line for line for the film.' : (f.english || ' Every stanza is the poet\u2019s own English, unchanged. Each fragment opens in the vault.')}</p>
     </section>
     <section><h2>${esc(f.poemsHeading || 'Poems in the film')}</h2><ul>${poems}</ul><h2>Credits</h2><dl>${credits}</dl></section>
   </div>
