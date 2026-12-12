@@ -141,7 +141,8 @@ const section = `${DNA_START}
 
                     <div class="dna-body">
                         <p class="lede">
-                            I am <span class="highlight">Kira Velerevich</span>. I write the poems, and I build
+                            I am <span class="highlight">Elena Revicheva</span>. Kira Velerevich is my pen name, and
+                            ATUONA is my gallery. I write the poems, and I build
                             the gallery they live in. Both halves are mine, and neither one
                             explains the other away.
                         </p>
