@@ -32,6 +32,35 @@
   .back{position:absolute;left:18px;top:30px;color:var(--muted);text-decoration:none;font-size:12px;letter-spacing:.2em}
   @media (max-width:640px){.back{position:static;display:block;text-align:left;margin-bottom:14px}}
   .back:hover{color:var(--red)}
+  /* top of the studio: menu + wording on pure black, then the dance band melting into the page (15 Dec 2026) */
+  header{border-bottom:0}
+  .bar{display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:0 auto;padding:16px 18px;position:relative;z-index:5}
+  .bar .home{color:var(--muted);text-decoration:none;font-size:12px;letter-spacing:.2em}.bar .home:hover{color:var(--red)}
+  .nav{display:flex;gap:22px;align-items:center}
+  .nav>a,.nav summary{color:#cfcfd4;text-decoration:none;font-size:12px;letter-spacing:.22em;cursor:pointer;list-style:none}
+  .nav summary::-webkit-details-marker{display:none}.nav summary:after{content:" \25BE";font-size:10px}
+  .nav>a:hover,.nav summary:hover{color:#fff}
+  .nav .cta{border:1px solid #c9a46a;color:#fff;padding:9px 16px}
+  .nav details{position:relative}
+  .menu{position:absolute;right:-120px;top:34px;width:620px;display:grid;grid-template-columns:1fr 1fr;gap:6px 26px;background:#0e0e11;border:1px solid #232329;border-radius:12px;padding:20px 22px;text-align:left;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+  .menu h4{grid-column:auto;margin:0 0 6px;font:500 10px 'Courier New',monospace;letter-spacing:.35em;color:#8a8a90}
+  .menu a{display:block;text-decoration:none;padding:8px 0;color:#f0f0f0;font-size:14px}
+  .menu a span{display:block;color:#8a8a90;font-size:12px;margin-top:3px;line-height:1.45;letter-spacing:0}
+  .menu a:hover{color:var(--red)}
+  .brandbox{text-align:center;padding:26px 18px 10px}
+  .band{position:relative;max-width:1400px;margin:14px auto 0;aspect-ratio:16/7;overflow:hidden;background:#000 url(/aifilmstudio/media/studio-dance-poster.jpg) center/cover no-repeat;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 4%,#000 30%,#000 66%,transparent 100%),linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to bottom,transparent 0,transparent 4%,#000 30%,#000 66%,transparent 100%),linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%);mask-composite:intersect}
+  .band video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease;filter:brightness(.92)}
+  .band video.on{opacity:1}
+  .now{text-align:center;margin:-4px 0 6px;font-size:11px;letter-spacing:.32em;color:#9a9aa0}
+  .now a{color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:19px;letter-spacing:.04em;margin:0 10px}.now a:hover{color:var(--red)}
+  .now b{color:var(--red);font-weight:400}
+  .bar a,.nav summary{white-space:nowrap}
+  @media (max-width:420px){.hw{display:none}}
+  @media (max-width:760px){.nav>a:not(.cta){display:none}.nav{gap:12px}.bar{padding:14px 12px}.bar .home,.nav summary{font-size:10px;letter-spacing:.14em}.nav .cta{padding:7px 9px;font-size:10px;letter-spacing:.14em}
+    .menu{position:fixed;left:12px;right:12px;top:60px;width:auto;grid-template-columns:1fr;max-height:75vh;overflow:auto}
+    .band{aspect-ratio:4/3}.now{font-size:10px;letter-spacing:.2em}.now a{font-size:17px;margin:0 6px}}
   .wrap{max-width:820px;margin:0 auto;padding:22px 16px 64px}
   .film{margin:0 0 38px;border:1px solid #16161a;border-radius:10px;padding:14px;background:#0c0c0e}
   .film h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:23px;margin:0 0 4px;letter-spacing:.02em;color:#fff}
@@ -45,12 +74,53 @@
 </head>
 <body>
 <header>
-  <a class="back" href="/">&larr; ATUONA</a>
+  <div class="bar">
+    <a class="home" href="/">&larr; <span class="hw">ATUONA </span>GALLERY</a>
+    <nav class="nav" aria-label="Studio">
+      <details><summary>THE STUDIO</summary>
+        <div class="menu">
+          <div><h4>WATCH</h4>
+            <a href="#films">All ten films<span>Every finished film, free to watch, newest first.</span></a>
+            <a href="/aifilmstudio/mortal-kombat/">Mortal Kombat<span>The new film, from fragment #101: its film sheet.</span></a>
+            <a href="/aifilmstudio/arearea/">Arearea<span>Film sheet: the poem, the shots, the making.</span></a>
+            <a href="/aifilmstudio/crimson-escape/">Crimson Escape<span>Film sheet.</span></a>
+            <a href="/aifilmstudio/could-not-generate-content/">Could Not Generate Content<span>Film sheet.</span></a>
+          </div>
+          <div><h4>THE GALLERY</h4>
+            <a href="/#vault">The Vault<span>The fragments these films grow from, set as a book.</span></a>
+            <a href="/#dna">DNA<span>Who is behind ATUONA: the poet and the builder.</span></a>
+            <a href="/#about">Manifesto<span>What this gallery stands for.</span></a>
+            <a href="/#gallery">Mint a fragment<span>Keep a fragment on the blockchain.</span></a>
+          </div>
+        </div>
+      </details>
+      <a href="/#vault">THE VAULT</a>
+      <a href="/#dna">DNA</a>
+      <a class="cta" href="#films">WATCH THE FILMS</a>
+    </nav>
+  </div>
+  <div class="brandbox">
   <h1 class="brand" style="margin:0">ATUONA</h1>
   <div class="tag">ARTHOUSE STUDIO</div>
   <div class="sub">Underground Aesthetic Cinema</div>
   <div class="adult" role="note" aria-label="18+ unrestricted expression"><span class="r">18+</span><span class="t">UNRESTRICTED<br>EXPRESSION</span></div>
+  </div>
 </header>
+<div class="band" aria-hidden="true"><video id="dance" muted playsinline loop preload="none" poster="/aifilmstudio/media/studio-dance-poster.jpg"></video></div>
+<div class="now"><b>NOW SHOWING</b> &middot; <a href="#films">Mortal Kombat</a> &middot; 7:28 &middot; FILM #10</div>
+<script>
+  /* The dance reel: the poster is the page; the film fades in only when it can play.
+     Phones get their own 640x360 encode; Data Saver, 2g and reduced motion keep the poster only. */
+  (function(){
+    var v=document.getElementById('dance'); if(!v) return;
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c=navigator.connection; if(c&&(c.saveData===true||/^(slow-)?2g$/.test(c.effectiveType||''))) return;
+    v.src=window.innerWidth<860?'/aifilmstudio/media/studio-dance-m.mp4':'/aifilmstudio/media/studio-dance.mp4';
+    v.addEventListener('canplay',function(){v.classList.add('on');var p=v.play();if(p&&p.catch)p.catch(function(){});},{once:true});
+    v.load();
+  })();
+  document.addEventListener('click',function(e){var d=document.querySelector('.nav details');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+</script>
 <div class="wrap" id="films"><div class="msg">Loading films&hellip;</div></div>
 <noscript><div class="wrap"><h2>Films from the ATUONA AI Film Studio</h2><ul><li><a href="https://webhook.aideazz.xyz/cto/films/mortal-kombat-2026-12-14T23-55-00.mp4">Mortal Kombat</a> — released <time datetime="2026-12-11">2026-12-11</time></li><li><a href="https://webhook.aideazz.xyz/cto/films/arearea-2026-10-11T20-16-33.mp4">Arearea</a> — released <time datetime="2026-10-10">2026-10-10</time> · <a href="/aifilmstudio/arearea/">film sheet</a></li><li><a href="https://webhook.aideazz.xyz/cto/films/crimson-escape-2026-09-22T16-32-00.mp4">Crimson Escape</a> — released <time datetime="2026-09-22">2026-09-22</time> · <a href="/aifilmstudio/crimson-escape/">film sheet</a></li><li><a href="https://webhook.aideazz.xyz/cto/films/could-not-generate-content-2026-09-22T10-50-15.mp4">Could not generate content.</a> — released <time datetime="2026-09-22">2026-09-22</time> · <a href="/aifilmstudio/could-not-generate-content/">film sheet</a></li><li><a href="https://webhook.aideazz.xyz/cto/films/recovered-2026-07-04T11-04-13.mp4">Recovered</a> — released <time datetime="2026-07-04">2026-07-04</time></li><li><a href="https://webhook.aideazz.xyz/cto/films/reprint-2026-07-03T12-31-02.mp4">Reprint</a> — released <time datetime="2026-07-03">2026-07-03</time></li><li><a href="https://webhook.aideazz.xyz/cto/films/the-secret-exhibition-02-07-2026-2026-07-02T16-48-08.mp4">The Secret Exhibition</a> — released <time datetime="2026-07-02">2026-07-02</time></li><li><a href="https://webhook.aideazz.xyz/cto/films/stanzas-19-06-2026-2026-06-19T14-41-52.mp4">Stanzas</a> — released <time datetime="2026-06-19">2026-06-19</time></li><li><a href="https://webhook.aideazz.xyz/cto/films/between-compile-and-run-2026-06-17T13-41-04.mp4">Between Compile And Run</a> — released <time datetime="2026-06-17">2026-06-17</time></li><li><a href="https://webhook.aideazz.xyz/cto/films/Atuona.xyz__Paradise.js-2026-05-20T12-00-22.mp4">Atuona.xyz // Paradise.js</a> — released <time datetime="2026-05-20">2026-05-20</time></li></ul><p>By <a href="https://aideazz.xyz/portfolio">Elena Revicheva</a>. Enable JavaScript to watch them inline.</p></div></noscript>
 <script>
