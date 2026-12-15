@@ -48,7 +48,7 @@
   .menu a span{display:block;color:#8a8a90;font-size:12px;margin-top:3px;line-height:1.45;letter-spacing:0}
   .menu a:hover{color:var(--red)}
   .brandbox{text-align:center;padding:26px 18px 10px}
-  .band{position:relative;max-width:1400px;margin:14px auto 0;aspect-ratio:16/7;overflow:hidden;background:#000 url(/aifilmstudio/media/studio-dance-hd-poster.jpg) center/cover no-repeat;
+  .band{position:relative;max-width:1400px;margin:14px auto 0;aspect-ratio:16/7;overflow:hidden;background:#000 url(/aifilmstudio/media/studio-moon-poster.jpg) center/cover no-repeat;
     -webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 4%,#000 30%,#000 66%,transparent 100%),linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;
     mask-image:linear-gradient(to bottom,transparent 0,transparent 4%,#000 30%,#000 66%,transparent 100%),linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%);mask-composite:intersect}
   .band video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease;}
@@ -106,7 +106,7 @@
   <div class="adult" role="note" aria-label="18+ unrestricted expression"><span class="r">18+</span><span class="t">UNRESTRICTED<br>EXPRESSION</span></div>
   </div>
 </header>
-<div class="band" aria-hidden="true"><video id="dance" muted playsinline loop preload="none" poster="/aifilmstudio/media/studio-dance-hd-poster.jpg"></video></div>
+<div class="band" aria-hidden="true"><video id="dance" muted playsinline loop preload="none" poster="/aifilmstudio/media/studio-moon-poster.jpg"></video></div>
 <div class="now"><b>NOW SHOWING</b> &middot; <a href="#films">Mortal Kombat</a> &middot; 7:28 &middot; FILM #10</div>
 <script>
   /* The dance reel: the poster is the page; the film fades in only when it can play.
@@ -115,10 +115,10 @@
     var v=document.getElementById('dance'); if(!v) return;
     if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var c=navigator.connection; if(c&&(c.saveData===true||/^(slow-)?2g$/.test(c.effectiveType||''))) return;
-    /* Full dance: Mortal Kombat 8b/8c with its glitches + the Arearea dance, 54 s. Computers: AV1 1600x900 where the
+    /* Full dance, 52 s: opens on Mila and Kira under the red moon (her pick, 15 Dec), then Mortal Kombat 8b/8c with its glitches, then the Arearea dance (the cage scene is left out). Computers: AV1 1600x900 where the
        browser plays it (Chrome, Edge, Firefox), H.264 otherwise (Safari); phones: H.264 960x540. */
     var av1=v.canPlayType('video/mp4; codecs="av01.0.08M.08"');
-    v.src=window.innerWidth<860?'/aifilmstudio/media/studio-dance-hd-m.mp4':(av1?'/aifilmstudio/media/studio-dance-hd.av1.mp4':'/aifilmstudio/media/studio-dance-hd.mp4');
+    v.src=window.innerWidth<860?'/aifilmstudio/media/studio-moon-m.mp4':(av1?'/aifilmstudio/media/studio-moon.av1.mp4':'/aifilmstudio/media/studio-moon.mp4');
     v.addEventListener('canplay',function(){v.classList.add('on');var p=v.play();if(p&&p.catch)p.catch(function(){});},{once:true});
     v.load();
   })();
