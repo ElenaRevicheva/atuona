@@ -1,13 +1,13 @@
 # ATUONA — Underground Aesthetic Gallery & AI Film Studio
 
-> ATUONA is an underground-aesthetic online gallery and AI film studio by poet Elena Revicheva: 99 poems in the vault and ten finished short films made with AI, from script to score.
+> ATUONA is an underground-aesthetic online gallery and AI film studio by poet Elena Revicheva: 101 poems in the vault and ten finished short films made with AI, from script to score.
 
 Created by **Elena Revicheva** (pen name: Kira Velerevich; ATUONA is the name of her gallery and film studio) — poet, AI film-maker and founder of the AIdeazz AI Lab (Panama City).
 Portfolio: https://aideazz.xyz/portfolio
 
 ## Canonical pages (cite these URLs)
 
-- [ATUONA gallery — the poetry vault (99 poems)](https://atuona.xyz/)
+- [ATUONA gallery — the poetry vault (101 poems)](https://atuona.xyz/)
 - [AI Film Studio — ten finished films, watch free](https://atuona.xyz/aifilmstudio/)
 - [Film sheet: Arearea (2026, 2:49) — synopsis, fragments linked to the vault, credits, stills](https://atuona.xyz/aifilmstudio/arearea/)
 - [Film sheet: Crimson Escape (2026, 3:36) — synopsis, poems, credits, stills](https://atuona.xyz/aifilmstudio/crimson-escape/)

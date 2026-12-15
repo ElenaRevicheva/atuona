@@ -444,7 +444,7 @@ const CSS = `
     }
 
     /* Without JavaScript every part and every poem simply stands open and the
-       page is a plain, complete document — all ninety-nine texts, readable and
+       page is a plain, complete document — every text in the vault, readable and
        crawlable. The class is removed by script the moment the vault is parsed. */
     .vault.nojs .part-body,.vault.nojs .poem-body{max-height:none;overflow:visible;}
     .vault.nojs .part-mark,.vault.nojs .poem-open,.vault.nojs .vault-tools{display:none;}
@@ -756,8 +756,17 @@ if (dropped.length) throw new Error(`styling classes dropped: ${dropped.join(', 
 if (CHECK) {
   console.log(`build-vault --check: ${total} poems, ${nowBtn.length} claim buttons preserved. Nothing written.`);
 } else {
+  /* The public count follows the vault (Elena, 15 Dec 2026: "My only one source of truth is my Live website").
+     #100 and #101 went live while the page description, the link preview, the schema and llms.txt still said
+     "99 poems", because that number was typed by hand. Now every build writes the real count there. */
+  html = html.replace(/\b\d+ poems in the vault/g, `${total} poems in the vault`);
+  const LLMS = join(ROOT, 'public', 'llms.txt');
+  const llms = readFileSync(LLMS, 'utf8');
+  const llmsNow = llms.replace(/\b\d+ poems in the vault/g, `${total} poems in the vault`)
+                      .replace(/the poetry vault \(\d+ poems\)/g, `the poetry vault (${total} poems)`);
+  if (llmsNow !== llms) writeFileSync(LLMS, llmsNow, 'utf8');
   writeFileSync(HTML, html, 'utf8');
-  console.log(`build-vault: ${total} poems in ${PARTS.length} parts → index.html`);
+  console.log(`build-vault: ${total} poems in ${PARTS.length} parts → index.html (count also in the description, schema and llms.txt)`);
   PARTS.forEach((p) => {
     const n = poems.filter((x) => x.venue === p.venue).length;
     console.log(`  ${p.num.padEnd(8)} ${p.title.padEnd(9)} ${unitCount(n)}`);
