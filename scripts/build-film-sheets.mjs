@@ -26,7 +26,7 @@ const FILMS = [
     poemsHeading: 'Fragment in the film',
     title: 'Mortal Kombat',
     file: 'mortal-kombat-2026-12-14T23-55-00.mp4',
-    seconds: 449,
+    seconds: 448,
     released: '2026-12-11',
     number: 10,
     logline: 'A birthday in a Panama downpour: a woman at war with herself, with memory and with one man, until she simply rises.',
