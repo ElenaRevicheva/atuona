@@ -9123,6 +9123,29 @@ Just for ODAT, твою мать.</div>
                 });
             });
             
+            // Deep links (15 Dec 2026): the film studio menu links to /#vault, /#dna, /#about and /#gallery.
+            // Open that section through its own menu link, so the transition is the same as a click;
+            // #vault shows the home section and scrolls to the Vault inside it. Poem links (#p001) are left to land().
+            function openFromHash() {
+                var h = (location.hash || '').slice(1);
+                if (!/^(vault|dna|about|gallery|home)$/.test(h)) return;
+                var target = h === 'vault' ? 'home' : h;
+                var link = document.querySelector('.nav .nav-link[href="#' + target + '"]');
+                var shown = document.querySelector('.section:not(.hidden)');
+                if (link && (!shown || shown.id !== target)) link.click();
+                if (h !== 'vault') setTimeout(function () { window.scrollTo({ top: 0, behavior: 'auto' }); }, 450);
+                if (h === 'vault') {
+                    setTimeout(function () {
+                        var v = document.getElementById('vault');
+                        if (!v) return;
+                        var y = v.getBoundingClientRect().top + window.pageYOffset - 170;
+                        window.scrollTo({ top: y < 0 ? 0 : y, behavior: 'smooth' });
+                    }, 700);
+                }
+            }
+            openFromHash();
+            window.addEventListener('hashchange', openFromHash);
+
             function showTargetSection(targetId) {
                 const targetSection = document.getElementById(targetId);
                 if (targetSection) {
