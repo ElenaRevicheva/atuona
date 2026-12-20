@@ -22,6 +22,7 @@ const FILMS_BASE = 'https://webhook.aideazz.xyz/cto/films/';
 const FILMS = [
   {
     slug: 'dolls-postmortems',
+    mood: 'For adults only (18+): nudity and desire, shown as art.',
     english: ' The English was written with AI help and approved by the poet. Each fragment opens in the vault.',
     poemsHeading: 'Fragments in the film',
     title: 'Dolls’ Postmortems',
@@ -403,7 +404,7 @@ function page(f) {
   <video controls preload="metadata" playsinline poster="still-1.jpg" src="${esc(video)}"></video>
   <div class="grid">
     <section class="syn"><h2>Synopsis</h2>${f.synopsis.map((p) => `<p>${esc(p)}</p>`).join('')}
-      <p style="font-size:14px;color:var(--muted)">Adult in mood, never explicit. On screen and in the voice: English.${f.poems.some((p) => p[2] === 'LITPROM') ? ' The LITPROM poems exist only in Russian and were translated line for line for the film.' : (f.english || ' Every stanza is the poet\u2019s own English, unchanged. Each fragment opens in the vault.')}</p>
+      <p style="font-size:14px;color:var(--muted)">${f.mood || 'Adult in mood, never explicit.'} On screen and in the voice: English.${f.poems.some((p) => p[2] === 'LITPROM') ? ' The LITPROM poems exist only in Russian and were translated line for line for the film.' : (f.english || ' Every stanza is the poet\u2019s own English, unchanged. Each fragment opens in the vault.')}</p>
     </section>
     <section><h2>${esc(f.poemsHeading || 'Poems in the film')}</h2><ul>${poems}</ul><h2>Credits</h2><dl>${credits}</dl></section>
   </div>
