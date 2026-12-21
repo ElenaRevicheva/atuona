@@ -390,6 +390,7 @@ function page(f) {
   .grid>*{min-width:0}body{overflow-wrap:anywhere}
   @media(max-width:760px){.grid{grid-template-columns:1fr}.stills{grid-template-columns:1fr}h1{font-size:28px}}
 </style>
+<!-- analytics:ga4 (same property as aideazz.xyz; reports split by hostname) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-TL5S8V23LT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TL5S8V23LT');</script>
 </head>
 <body>
 <header>
