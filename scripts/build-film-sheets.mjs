@@ -47,7 +47,7 @@ const FILMS = [
       ['#019', 'Апокалипсис', 'ATUONA'],
     ],
     credits: [
-      ['Fragments, direction, edit', 'Elena Revicheva (pen name Kira Velerevich)'],
+      ['Fragments, direction, edit', 'Kira Velerevich'],
       ['Her artworks in the film', 'The letter A, Wallland, the hooks, Apocalipsed: never redrawn by an engine; every glitch, double, rack focus and light on them is pixel math'],
       ['Characters', 'Kira, Mila, Ule and Jean-Marc'],
       ['Image', 'Stills: Seedream v5 Pro (Venice, Replicate)'],
@@ -77,7 +77,7 @@ const FILMS = [
       ['#101', 'МОРТАЛ КОМБАТ', 'ATUONA'],
     ],
     credits: [
-      ['Fragment, direction, edit', 'Elena Revicheva (pen name Kira Velerevich)'],
+      ['Fragment, direction, edit', 'Kira Velerevich'],
       ['Characters', 'Kira; her mother; Ule, a Norwegian collector; Mila and Jean-Marc'],
       ['Image', 'Keyframes from the cast’s reference portraits: Seedream v5 Pro, some edits by Nano Banana (Venice)'],
       ['Motion', 'Kling O3 Pro · a few shots by Seedance 2.5 and Wan 3.0 (Venice)'],
@@ -201,7 +201,7 @@ const FILMS = [
     "credits": [
       [
         "Fragments, direction, edit",
-        "Elena Revicheva (pen name Kira Velerevich)"
+        "Kira Velerevich"
       ],
       [
         "Characters",
@@ -251,7 +251,7 @@ const FILMS = [
       ['#095', 'The Secret Exhibition', 'ATUONA'],
     ],
     credits: [
-      ['Poems, direction, edit', 'Elena Revicheva (pen name Kira Velerevich)'],
+      ['Poems, direction, edit', 'Kira Velerevich'],
       ['Characters', 'Kira, and Ule, a Norwegian collector'],
       ['Image', 'Flux 2 Max keyframes, from two character reference portraits'],
       ['Motion', 'Wan 2.7 (close shots) · Grok Imagine Video 1.5 (wide shots)'],
@@ -288,7 +288,7 @@ const FILMS = [
       ['#091', 'Code and Canvas', 'ATUONA'],
     ],
     credits: [
-      ['Poems, direction, edit', 'Elena Revicheva (pen name Kira Velerevich)'],
+      ['Poems, direction, edit', 'Kira Velerevich'],
       ['Material', '19 video renders and 20 stills from the artist’s own sessions, all used, nothing added'],
       ['Image', 'Flux 2 Pro stills'],
       ['Motion', 'Luma, Kling, Veo, Seedance · stills set in motion with a depth-based 2.5D camera (Depth Anything V2)'],
@@ -312,7 +312,7 @@ function page(f) {
   const url = `${SITE}/aifilmstudio/${f.slug}/`;
   const video = FILMS_BASE + f.file;
   const year = f.released.slice(0, 4);
-  const desc = `${f.title} (${year}, ${mmss(f.seconds)}) — a poem-film by Elena Revicheva (pen name Kira Velerevich) from the ATUONA Arthouse Studio. ${f.logline}`;
+  const desc = `${f.title} (${year}, ${mmss(f.seconds)}) — a poem-film by Kira Velerevich from the ATUONA Arthouse Studio. ${f.logline}`;
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'Movie',
@@ -325,8 +325,8 @@ function page(f) {
     inLanguage: 'en',
     genre: ['Poetry film', 'Experimental', 'AI cinema'],
     image: (f.stills.length ? f.stills.map((_, i) => i + 1) : [1]).map((i) => `${url}still-${i}.jpg`),
-    director: { '@type': 'Person', name: 'Elena Revicheva', alternateName: 'Kira Velerevich', url: `${SITE}/` },
-    author: { '@type': 'Person', name: 'Elena Revicheva', alternateName: 'Kira Velerevich' },
+    director: { '@type': 'Person', name: 'Kira Velerevich', url: `${SITE}/` },
+    author: { '@type': 'Person', name: 'Kira Velerevich' },
     productionCompany: { '@type': 'Organization', name: 'ATUONA Arthouse Studio', url: `${SITE}/aifilmstudio/` },
     trailer: { '@type': 'VideoObject', name: f.title, contentUrl: video, thumbnailUrl: `${url}still-1.jpg`, uploadDate: f.released, duration: iso(f.seconds) },
   };
@@ -348,7 +348,7 @@ function page(f) {
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="video.movie">
 <meta property="og:site_name" content="ATUONA">
-<meta property="og:title" content="${esc(f.title)} — a poem-film by Elena Revicheva (pen name Kira Velerevich)">
+<meta property="og:title" content="${esc(f.title)} — a poem-film by Kira Velerevich">
 <meta property="og:description" content="${esc(f.logline)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${url}still-1.jpg">
@@ -410,9 +410,9 @@ function page(f) {
     <section><h2>${esc(f.poemsHeading || 'Poems in the film')}</h2><ul>${poems}</ul><h2>Credits</h2><dl>${credits}</dl></section>
   </div>
   ${f.stills.length ? `<div class="stills">${stills}</div>` : ''}
-  <div class="links"><a href="${esc(video)}">Watch the film</a><a href="/">The vault: 99 fragments</a><a href="https://aideazz.xyz/portfolio">Artist portfolio</a></div>
+  <div class="links"><a href="${esc(video)}">Watch the film</a><a href="/">The vault: 99 fragments</a><a href="https://www.instagram.com/kiravelerevich/">Instagram</a></div>
 </main>
-<footer>ATUONA Arthouse Studio &middot; <a href="https://atuona.xyz">atuona.xyz</a> &middot; A project of <strong>AIdeazz</strong> AI Lab &middot; <a href="https://aideazz.xyz/portfolio">aideazz.xyz/portfolio</a><br>Screenings, festivals, press: Elena Revicheva (pen name Kira Velerevich) &middot; &copy; ${year}</footer>
+<footer>ATUONA Arthouse Studio &middot; <a href="https://atuona.xyz">atuona.xyz</a> &middot; A project of <strong>AIdeazz</strong> AI Lab &middot; <a href="https://aideazz.xyz">aideazz.xyz</a><br>Screenings, festivals, press: Kira Velerevich &middot; &copy; ${year}</footer>
 </body>
 </html>
 `;

@@ -141,7 +141,7 @@ const section = `${DNA_START}
 
                     <div class="dna-body">
                         <p class="lede">
-                            I am <span class="highlight">Elena Revicheva</span>. Kira Velerevich is my pen name, and
+                            I am <span class="highlight">Kira Velerevich</span>, and
                             ATUONA is my gallery. I write the poems, and I build
                             the gallery they live in. Both halves are mine, and neither one
                             explains the other away.
@@ -219,12 +219,6 @@ const section = `${DNA_START}
                             <p>Some revolutionaries fight with guns. Others fight with code. I chose the
                             latter, and the blockchain will remember.</p>
                         </div>
-
-                        <p>
-                            The engineering half of me lives at
-                            <a href="https://aideazz.xyz/portfolio" target="_blank" rel="noopener">aideazz.xyz/portfolio</a>
-                            — the systems, the outages, and what each one taught me.
-                        </p>
 
                         <div class="dna-sign">— From Atuona, with love</div>
                     </div>

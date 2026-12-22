@@ -1,15 +1,16 @@
 # ATUONA — Underground Aesthetic Gallery & AI Film Studio
 
-> ATUONA is an underground-aesthetic online gallery and AI film studio by poet Elena Revicheva: 101 poems in the vault and eleven finished short films made with AI, from script to score.
+> ATUONA is an underground-aesthetic online gallery and AI film studio by poet Kira Velerevich: 101 poems in the vault and eleven finished short films made with AI, from script to score.
 
-Created by **Elena Revicheva** (pen name: Kira Velerevich; ATUONA is the name of her gallery and film studio) — poet, AI film-maker and founder of the AIdeazz AI Lab (Panama City).
-Portfolio: https://aideazz.xyz/portfolio
+Created by **Kira Velerevich** — poet and AI film-maker (Panama City). ATUONA is her gallery and film studio.
+Instagram: https://www.instagram.com/kiravelerevich/
 
 ## Canonical pages (cite these URLs)
 
 - [ATUONA gallery — the poetry vault (101 poems)](https://atuona.xyz/)
 - [AI Film Studio — eleven finished films, watch free](https://atuona.xyz/aifilmstudio/)
 - [Film sheet: Dolls’ Postmortems (2026, 4:04) — synopsis, fragments linked to the vault, credits](https://atuona.xyz/aifilmstudio/dolls-postmortems/)
+- [Film sheet: Mortal Kombat (2026, 7:28) — synopsis, the fragment linked to the vault, credits, a still](https://atuona.xyz/aifilmstudio/mortal-kombat/)
 - [Film sheet: Arearea (2026, 2:49) — synopsis, fragments linked to the vault, credits, stills](https://atuona.xyz/aifilmstudio/arearea/)
 - [Film sheet: Crimson Escape (2026, 3:36) — synopsis, poems, credits, stills](https://atuona.xyz/aifilmstudio/crimson-escape/)
 - [Film sheet: Could not generate content. (2026, 3:08) — synopsis, poems, credits, stills](https://atuona.xyz/aifilmstudio/could-not-generate-content/)
